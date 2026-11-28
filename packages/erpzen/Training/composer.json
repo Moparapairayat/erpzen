@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/training",
+    "description": "Description for training package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Training\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Training\\Providers\\TrainingServiceProvider"
+            ]
+        }
+    }
+}

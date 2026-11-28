@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/google-captcha",
+    "description": "Description for google-captcha package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\GoogleCaptcha\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\GoogleCaptcha\\Providers\\GoogleCaptchaServiceProvider"
+            ]
+        }
+    }
+}

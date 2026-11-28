@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/ozow",
+    "description": "Description for ozow package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Ozow\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Ozow\\Providers\\OzowServiceProvider"
+            ]
+        }
+    }
+}

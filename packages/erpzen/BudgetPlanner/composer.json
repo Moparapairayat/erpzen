@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/budget-planner",
+    "description": "Description for budget-planner package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\BudgetPlanner\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\BudgetPlanner\\Providers\\BudgetPlannerServiceProvider"
+            ]
+        }
+    }
+}

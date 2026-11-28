@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/cashfree",
+    "description": "Description for cashfree package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Cashfree\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Cashfree\\Providers\\CashfreeServiceProvider"
+            ]
+        }
+    }
+}

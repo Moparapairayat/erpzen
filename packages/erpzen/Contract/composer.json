@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/contract",
+    "description": "Description for contract package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Contract\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Contract\\Providers\\ContractServiceProvider"
+            ]
+        }
+    }
+}

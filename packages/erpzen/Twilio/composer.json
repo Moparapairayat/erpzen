@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/twilio",
+    "description": "Description for twilio package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Twilio\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Twilio\\Providers\\TwilioServiceProvider"
+            ]
+        }
+    }
+}

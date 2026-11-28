@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/easebuzz",
+    "description": "Description for easebuzz package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Easebuzz\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Easebuzz\\Providers\\EasebuzzServiceProvider"
+            ]
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/pay-tab",
+    "description": "Description for pay-tab package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\PayTab\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\PayTab\\Providers\\PayTabServiceProvider"
+            ]
+        }
+    }
+}

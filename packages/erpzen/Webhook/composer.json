@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/webhook",
+    "description": "Description for webhook package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Webhook\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Webhook\\Providers\\WebhookServiceProvider"
+            ]
+        }
+    }
+}

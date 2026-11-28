@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/slack",
+    "description": "Description for slack package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Slack\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Slack\\Providers\\SlackServiceProvider"
+            ]
+        }
+    }
+}

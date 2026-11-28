@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/iyzipay",
+    "description": "Description for iyzipay package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Iyzipay\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Iyzipay\\Providers\\IyzipayServiceProvider"
+            ]
+        }
+    }
+}

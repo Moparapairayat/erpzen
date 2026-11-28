@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/mollie",
+    "description": "Description for mollie package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Mollie\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Mollie\\Providers\\MollieServiceProvider"
+            ]
+        }
+    }
+}

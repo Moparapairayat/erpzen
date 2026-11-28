@@ -1,0 +1,27 @@
+{
+    "name": "erpzen/paystack",
+    "description": "Paystack Payment Gateway Integration for ErpZen",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Paystack\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Paystack\\Providers\\PaystackServiceProvider"
+            ]
+        }
+    }
+}

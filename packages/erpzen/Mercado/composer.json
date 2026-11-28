@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/mercado",
+    "description": "Description for mercado package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Mercado\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Mercado\\Providers\\MercadoServiceProvider"
+            ]
+        }
+    }
+}

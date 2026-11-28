@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/coingate",
+    "description": "Description for coingate package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Coingate\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Coingate\\Providers\\CoingateServiceProvider"
+            ]
+        }
+    }
+}

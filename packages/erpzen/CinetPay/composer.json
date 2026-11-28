@@ -1,0 +1,26 @@
+
+{
+    "name": "erpzen/cinet-pay",
+    "description": "Description for cinet-pay package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\CinetPay\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\CinetPay\\Providers\\CinetPayServiceProvider"
+            ]
+        }
+    }
+}

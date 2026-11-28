@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/xendit",
+    "description": "Description for xendit package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Xendit\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Xendit\\Providers\\XenditServiceProvider"
+            ]
+        }
+    }
+}

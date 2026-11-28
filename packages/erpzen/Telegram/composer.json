@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/telegram",
+    "description": "Description for telegram package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Telegram\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Telegram\\Providers\\TelegramServiceProvider"
+            ]
+        }
+    }
+}

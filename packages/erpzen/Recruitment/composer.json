@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/recruitment",
+    "description": "Description for recruitment package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Recruitment\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Recruitment\\Providers\\RecruitmentServiceProvider"
+            ]
+        }
+    }
+}

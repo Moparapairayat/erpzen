@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/calendar",
+    "description": "Description for calendar package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Calendar\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Calendar\\Providers\\CalendarServiceProvider"
+            ]
+        }
+    }
+}

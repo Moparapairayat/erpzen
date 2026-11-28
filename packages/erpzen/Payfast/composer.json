@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/payfast",
+    "description": "Description for payfast package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Payfast\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Payfast\\Providers\\PayfastServiceProvider"
+            ]
+        }
+    }
+}

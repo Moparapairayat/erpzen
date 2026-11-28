@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/flutterwave",
+    "description": "Description for flutterwave package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Flutterwave\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Flutterwave\\Providers\\FlutterwaveServiceProvider"
+            ]
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "name": "erpzen/fedapay",
+    "description": "Description for fedapay package",
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "ErpZen\\Fedapay\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ErpZen",
+            "email": "support@erpzen.io"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ErpZen\\Fedapay\\Providers\\FedapayServiceProvider"
+            ]
+        }
+    }
+}
