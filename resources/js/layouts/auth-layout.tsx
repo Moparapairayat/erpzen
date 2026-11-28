@@ -11,6 +11,7 @@ export default function AuthLayout({
     sideContent,
     isCenteredHeader,
     icon,
+    variant,
     ...props
 }: {
     children: React.ReactNode;
@@ -21,11 +22,12 @@ export default function AuthLayout({
     sideContent?: React.ReactNode;
     isCenteredHeader?: boolean;
     icon?: React.ReactNode;
+    variant?: 'default' | 'login';
 }) {
     useFlashMessages();
     return (
         <BrandProvider>
-            <AuthLayoutTemplate title={title} description={description} statusType={statusType} status={status} sideContent={sideContent} isCenteredHeader={isCenteredHeader} icon={icon} {...props}>
+            <AuthLayoutTemplate title={title} description={description} statusType={statusType} status={status} sideContent={sideContent} isCenteredHeader={isCenteredHeader} icon={icon} variant={variant} {...props}>
                 {children}
             </AuthLayoutTemplate>
         </BrandProvider>

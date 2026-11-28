@@ -66,19 +66,19 @@ export function LanguageSwitcher() {
     return (
         <>
             <Select value={currentLanguage} onValueChange={handleLanguageChange}>
-                <SelectTrigger className="w-auto border-none shadow-none bg-transparent hover:bg-muted/50">
+                <SelectTrigger className="h-9 w-auto gap-2 rounded-full border border-slate-200 bg-white px-3 font-sans text-slate-800 shadow-sm transition-colors hover:border-emerald-300 hover:bg-emerald-50/60 focus:ring-2 focus:ring-emerald-100 [&>svg]:h-3.5 [&>svg]:w-3.5 [&>svg]:text-slate-500">
                     <div className="flex items-center gap-2">
-                        <Globe className="h-4 w-4 hidden sm:flex" />
-                        <span className="text-sm">{currentLang.flag}</span>
-                        <span className="text-sm hidden sm:flex">{currentLang.name}</span>
+                        <Globe className="h-4 w-4 text-emerald-700" />
+                        <span className="hidden text-xs font-medium text-slate-600 sm:inline-flex">{currentLang.code.toUpperCase()}</span>
+                        <span className="text-sm font-medium text-slate-800">{currentLang.name}</span>
                     </div>
                 </SelectTrigger>
-                <SelectContent align="end">
+                <SelectContent position="popper" align="end" viewportClassName="h-auto max-h-[min(70vh,560px)] w-full min-w-[220px]" className="z-[100] mt-1 max-h-[min(70vh,560px)] min-w-[220px] overflow-y-auto rounded-xl border border-slate-200 bg-white p-1.5 font-sans text-slate-800 shadow-[0_16px_40px_-18px_rgba(15,23,42,.35)]">
                     {languages.map((language: Language) => (
-                        <SelectItem key={language.code} value={language.code}>
-                            <div className="flex items-center gap-2">
-                                <span>{language.flag}</span>
-                                <span>{language.name}</span>
+                        <SelectItem key={language.code} value={language.code} className="group min-h-10 rounded-lg py-2 pl-9 pr-3 text-[14px] font-normal leading-5 text-slate-800 transition-colors focus:bg-emerald-50 focus:text-emerald-950 data-[state=checked]:bg-emerald-50 data-[state=checked]:font-semibold data-[state=checked]:text-emerald-900">
+                            <div className="flex min-w-0 items-center gap-2.5">
+                                <span className="inline-flex h-5 min-w-8 items-center justify-center rounded-md bg-slate-100 px-1 text-[10px] font-semibold leading-none text-slate-600 group-focus:bg-emerald-100 group-focus:text-emerald-800">{language.code.toUpperCase()}</span>
+                                <span className="truncate leading-5">{language.name}</span>
                             </div>
                         </SelectItem>
                     ))}

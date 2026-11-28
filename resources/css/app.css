@@ -477,3 +477,30 @@ input[type="password"]::-ms-clear {
     width: 0;
     height: 0;
 }
+
+@keyframes installer-success-pop {
+    0% { opacity: 0; transform: scale(.45) translateY(8px); }
+    70% { opacity: 1; transform: scale(1.12) translateY(0); }
+    100% { transform: scale(1); }
+}
+
+@keyframes installer-confetti-fall {
+    0% { opacity: 0; transform: translateY(0) rotate(0deg) scale(.5); }
+    15% { opacity: 1; }
+    100% { opacity: 0; transform: translateY(125px) rotate(210deg) scale(1); }
+}
+
+.installer-success-pop {
+    animation: installer-success-pop .65s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.installer-confetti {
+    animation: installer-confetti-fall 1.8s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .installer-success-pop,
+    .installer-confetti {
+        animation: none;
+    }
+}

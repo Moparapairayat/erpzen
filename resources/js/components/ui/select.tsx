@@ -75,8 +75,9 @@ const SelectContent = React.forwardRef<
   React.ElementRef<typeof SelectPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof SelectPrimitive.Content> & {
     searchable?: boolean
+    viewportClassName?: string
   }
->(({ className, children, position = "popper", searchable = false, ...props }, ref) => {
+>(({ className, children, position = "popper", searchable = false, viewportClassName, ...props }, ref) => {
   const [search, setSearch] = React.useState("")
 
   const filteredChildren = React.useMemo(() => {
@@ -129,7 +130,8 @@ const SelectContent = React.forwardRef<
           className={cn(
             "p-1 overflow-y-auto",
             position === "popper" &&
-            "h-[var(--radix-select-trigger-height)] w-full min-w-[var(--radix-select-trigger-width)]"
+            "h-[var(--radix-select-trigger-height)] w-full min-w-[var(--radix-select-trigger-width)]",
+            viewportClassName
           )}
         >
           {filteredChildren}

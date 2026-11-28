@@ -18,6 +18,7 @@ interface AuthLayoutProps {
     sideContent?: ReactNode;
     isCenteredHeader?: boolean;
     icon?: ReactNode;
+    variant?: 'default' | 'login';
 }
 
 export default function AuthSimpleLayout({
@@ -29,6 +30,7 @@ export default function AuthSimpleLayout({
     sideContent,
     isCenteredHeader,
     icon,
+    variant = 'default',
 }: PropsWithChildren<AuthLayoutProps>) {
     const { settings, getPrimaryColor } = useBrand();
     const { i18n } = useTranslation();
@@ -40,6 +42,41 @@ export default function AuthSimpleLayout({
     const logoSrc = settings.themeMode === 'dark' ? (settings.logo_light || settings.logo_dark) : (settings.logo_dark || settings.logo_light);
     const primaryColor = getPrimaryColor();
     const companyName = settings.titleText || 'ERPZen SaaS';
+
+    if (variant === 'login') {
+        return (
+            <div className={dir + ' login-brand min-h-screen bg-[#f4f7f5] px-3 py-4 font-sans text-[#052638] sm:px-6 sm:py-6 lg:px-8 lg:py-8'} dir={dir} style={{ direction: dir }}>
+                <Head title={title} />
+                <style>{'.login-brand .bg-primary { background-color:#10B981 !important; color:#052638 !important; }\n.login-brand .bg-primary:hover { background-color:#059669 !important; }\n.login-brand .text-primary { color:#047857 !important; }\n.login-brand .border-primary { border-color:#10B981 !important; }\n.login-brand .focus\\:border-primary:focus { border-color:#10B981 !important; }'}</style>
+                <main className="mx-auto flex w-full max-w-[1040px] items-center py-2 sm:py-0 lg:min-h-[calc(100dvh-64px)]">
+                    <div className="grid w-full overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_24px_70px_-40px_rgba(5,38,56,0.3)] sm:rounded-3xl lg:grid-cols-[0.9fr_1.1fr] lg:rounded-[28px]">
+                        <section className="flex flex-col px-5 py-6 sm:px-8 sm:py-9 lg:px-10 lg:py-10 xl:px-12">
+                            <header className="flex items-center justify-between gap-4">
+                                <Link href={route('login')} className="inline-flex rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981] focus-visible:ring-offset-4" aria-label="ERPZen login">
+                                    <img src="/erpzen-logo.png" alt="ERPZEN" className="h-9 w-[180px] object-contain object-left" />
+                                </Link>
+                                <LanguageSwitcher />
+                            </header>
+                            <div className="my-auto w-full max-w-md py-6 sm:py-8 lg:py-10">
+                                {icon && <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#ECFDF5] text-[#047857]">{icon}</div>}
+                                <h1 className="text-2xl font-bold tracking-tight text-[#052638] sm:text-3xl">{title}</h1>
+                                {description && <p className="mt-2 text-sm font-medium leading-6 text-gray-600">{description}</p>}
+                                {status && <div className={'mt-5 rounded-lg border p-3 text-sm font-medium ' + (statusType === 'success' ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-red-200 bg-red-50 text-red-800')}>{status}</div>}
+                                <div className="mt-7">{children}</div>
+                            </div>
+                            <footer className="border-t border-gray-100 pt-4 text-xs font-medium text-gray-500">
+                                By <span className="font-semibold text-[#052638]">Waasi Technologies Group</span>
+                            </footer>
+                        </section>
+                        <aside className="relative min-h-[300px] overflow-hidden bg-[#ECFDF5] p-3 sm:min-h-[360px] sm:p-4 lg:flex lg:min-h-[min(680px,calc(100dvh-96px))] lg:p-5">
+                            <div className="relative z-10 flex min-h-[274px] w-full flex-col sm:min-h-[328px] lg:min-h-0">{sideContent}</div>
+                        </aside>
+                    </div>
+                </main>
+                <CookieConsent settings={adminAllSetting || {}} />
+            </div>
+        );
+    }
 
     return (
         <div className={`${dir} min-h-[100dvh] h-[100dvh] overflow-hidden flex flex-col [@media(min-width:769px)]:flex-row w-full bg-white dark:bg-gray-900 font-sans`} dir={dir} style={{ direction: dir }}>

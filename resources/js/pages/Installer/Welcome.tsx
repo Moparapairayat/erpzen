@@ -13,7 +13,7 @@ export default function Welcome() {
                     <section className="flex flex-col justify-between px-7 py-10 sm:px-12 sm:py-12 lg:px-14">
                         <div>
                             <div className="mb-14 flex items-center gap-3">
-                                <img src="/erpzen-logo.png" alt="ERPZEN" className="h-9 w-[148px] object-contain object-left" />
+                                <img src="/erpzen-logo.png" alt="ERPZEN" className="h-9 w-[180px] object-contain object-left" />
                                 <span className="h-6 border-l border-gray-200" aria-hidden="true" />
                                 <span className="text-sm font-medium text-gray-700">Installation</span>
                             </div>

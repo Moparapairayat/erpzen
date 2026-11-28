@@ -45,155 +45,41 @@ import { usePageButtons } from '@/hooks/usePageButtons';
 
 function LoginSideContent() {
     const { t } = useTranslation();
-    const { settings } = useBrand();
-    const companyName = settings?.titleText || 'ERPZen SaaS';
 
     return (
-        <>
-            <h2 className="text-4xl lg:text-[44px] [@media(max-width:1300px)]:text-[28px] [@media(max-height:850px)]:text-[24px] [@media(max-height:620px)]:text-[20px] font-bold text-[#1E293B] dark:text-white mb-6 [@media(max-height:850px)]:mb-2 [@media(max-height:620px)]:mb-1 leading-[1.2]">
-                {t("Streamline Your Business Operations")}<br />
-                {t("Smarter with")} <span className="text-primary">{companyName}</span>
-            </h2>
-            <p className="text-[#475569] dark:text-gray-300 text-lg [@media(max-height:850px)]:text-sm [@media(max-height:620px)]:text-xs mb-12 [@media(max-height:850px)]:mb-4 [@media(max-height:620px)]:hidden max-w-lg leading-relaxed [@media(max-width:1300px)]:text-sm [@media(max-height:850px)]:text-xs">
-                {t("Manage HRM, Accounting, POS, Recruitment, Products, and Contracts - all in one powerful platform.")}
-            </p>
-
-            {/* Cards wrapper */}
-            <div className="space-y-4 max-w-[100%] lg:max-w-[90%] mx-auto">
-                {/* Huge Main Dashboard Card */}
-                <div className="bg-white dark:bg-gray-900 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-gray-100/50 dark:border-gray-700 p-4 sm:p-6 [@media(max-height:850px)]:p-2 [@media(max-height:620px)]:p-1">
-
-                    <div className="flex items-center mb-5 [@media(max-height:850px)]:mb-2 [@media(max-height:620px)]:mb-1">
-                        <div className="w-8 h-8 rounded-lg dark:bg-gray-800 flex items-center justify-center ltr:mr-3 rtl:ml-3 bg-primary/15">
-                            <Building2 className="w-4 h-4 text-primary" />
-                        </div>
-                        <h3 className="font-bold text-gray-900 dark:text-white text-lg [@media(max-height:850px)]:text-sm [@media(max-height:620px)]:text-xs">{t("ERP Operations Overview")}</h3>
-                    </div>
-
-                    {/* Pipeline Steps Row */}
-                    <div className="grid grid-cols-2 2xl:flex 2xl:flex-row items-stretch justify-between gap-2 sm:gap-4 mb-4 sm:mb-8 [@media(max-height:850px)]:mb-2 [@media(max-height:620px)]:mb-1">
-                        {/* Step 1 */}
-                        <div className="w-full xl:flex-1 min-w-0 flex flex-col justify-between border border-gray-100 dark:border-gray-700 rounded-lg p-4 sm:p-2 lg:p-3 shadow-sm bg-white dark:bg-gray-800 min-h-[96px] [@media(max-width:1300px)]:min-h-[64px] [@media(max-height:850px)]:min-h-0 h-auto [@media(max-height:850px)]:p-1 [@media(max-height:620px)]:p-0.5">
-                            <div className="flex items-center mb-2 sm:mb-1">
-                                <Users className="w-5 h-5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-primary" />
-                                <span className="text-[14px] sm:text-[10px] lg:text-[12px] font-bold text-gray-900 dark:text-white ltr:ml-2 ltr:sm:ml-1 rtl:mr-2 rtl:sm:mr-1 truncate line-clamp-1">{t("HRM")}</span>
-                            </div>
-                            <div>
-                                <div className="text-2xl sm:text-xl lg:text-2xl [@media(max-height:850px)]:text-base [@media(max-height:620px)]:text-sm [@media(max-width:1300px)]:text-lg font-bold mb-2 text-primary">124</div>
-                                <div className="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
-                                    <div className="h-full w-full rounded-full bg-primary"></div>
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* Step 2 */}
-                        <div className="w-full xl:flex-1 min-w-0 flex flex-col justify-between border border-gray-100 dark:border-gray-700 rounded-lg p-4 sm:p-2 lg:p-3 shadow-sm bg-white dark:bg-gray-800 min-h-[96px] [@media(max-width:1300px)]:min-h-[64px] [@media(max-height:850px)]:min-h-0 h-auto [@media(max-height:850px)]:p-1 [@media(max-height:620px)]:p-0.5">
-                            <div className="flex items-center mb-2 sm:mb-1">
-                                <Calculator className="w-5 h-5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-primary" />
-                                <span className="text-[14px] sm:text-[10px] lg:text-[12px] font-bold text-gray-900 dark:text-white ltr:ml-2 ltr:sm:ml-1 rtl:mr-2 rtl:sm:mr-1 truncate line-clamp-1">{t("Accounting")}</span>
-                            </div>
-                            <div>
-                                <div className="text-2xl sm:text-xl lg:text-2xl [@media(max-height:850px)]:text-base [@media(max-height:620px)]:text-sm [@media(max-width:1300px)]:text-lg font-bold mb-2 text-primary">842</div>
-                                <div className="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
-                                    <div className="h-full w-3/4 rounded-full bg-primary"></div>
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* Step 3 */}
-                        <div className="w-full xl:flex-1 min-w-0 flex flex-col justify-between border border-gray-100 dark:border-gray-700 rounded-lg p-4 sm:p-2 lg:p-3 shadow-sm bg-white dark:bg-gray-800 min-h-[96px] [@media(max-width:1300px)]:min-h-[64px] [@media(max-height:850px)]:min-h-0 h-auto [@media(max-height:850px)]:p-1 [@media(max-height:620px)]:p-0.5">
-                            <div className="flex items-center mb-2 sm:mb-1">
-                                <Package className="w-5 h-5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-primary" />
-                                <span className="text-[14px] sm:text-[10px] lg:text-[12px] font-bold text-gray-900 dark:text-white ltr:ml-2 ltr:sm:ml-1 rtl:mr-2 rtl:sm:mr-1 truncate line-clamp-1">{t("POS & Products")}</span>
-                            </div>
-                            <div>
-                                <div className="text-2xl sm:text-xl lg:text-2xl [@media(max-height:850px)]:text-base [@media(max-height:620px)]:text-sm [@media(max-width:1300px)]:text-lg font-bold mb-2 text-primary">315</div>
-                                <div className="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
-                                    <div className="h-full w-1/2 rounded-full bg-primary"></div>
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* Step 4 */}
-                        <div className="w-full xl:flex-1 min-w-0 flex flex-col justify-between border border-gray-100 dark:border-gray-700 rounded-lg p-4 sm:p-2 lg:p-3 shadow-sm bg-white dark:bg-gray-800 min-h-[96px] [@media(max-width:1300px)]:min-h-[64px] [@media(max-height:850px)]:min-h-0 h-auto [@media(max-height:850px)]:p-1 [@media(max-height:620px)]:p-0.5">
-                            <div className="flex items-center mb-2 sm:mb-1">
-                                <Briefcase className="w-5 h-5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-primary" />
-                                <span className="text-[14px] sm:text-[10px] lg:text-[12px] font-bold text-gray-900 dark:text-white ltr:ml-2 ltr:sm:ml-1 rtl:mr-2 rtl:sm:mr-1 truncate line-clamp-1">{t("Recruitment")}</span>
-                            </div>
-                            <div>
-                                <div className="text-2xl sm:text-xl lg:text-2xl [@media(max-height:850px)]:text-base [@media(max-height:620px)]:text-sm [@media(max-width:1300px)]:text-lg font-bold mb-2 text-primary">48</div>
-                                <div className="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
-                                    <div className="h-full w-1/4 rounded-full bg-primary"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    {/* Lower Stats Row inside the same Main Card */}
-                    <div className="grid grid-cols-2 gap-2 sm:gap-4 mt-4 sm:mt-6 [@media(max-height:850px)]:mt-2 [@media(max-height:620px)]:mt-1">
-                        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.06)] border border-gray-200 dark:border-gray-700 p-2 sm:p-4 flex flex-row items-center sm:items-start text-left [@media(max-height:650px)]:p-1">
-                            <div className="w-10 h-10 sm:w-14 sm:h-14 [@media(max-width:1300px)]:w-10 [@media(max-width:1300px)]:h-10 [@media(max-height:850px)]:w-8 [@media(max-height:850px)]:h-8 [@media(max-height:620px)]:w-6 [@media(max-height:620px)]:h-6 rounded-full dark:bg-gray-900 flex items-center justify-center ltr:mr-3 rtl:ml-3 sm:ltr:mr-4 sm:rtl:ml-4 flex-shrink-0 bg-primary/15">
-                                <FileSignature className="w-5 h-5 sm:w-6 sm:h-6 feature-icon text-primary" />
-                            </div>
-                            <div>
-                                <div className="text-[11px] sm:text-[13px] font-bold text-gray-900 dark:text-white mb-0.5 sm:mb-1 [@media(max-height:650px)]:text-[10px]">{t("Active Contracts")}</div>
-                                <div className="text-xl sm:text-3xl [@media(max-height:850px)]:text-xl [@media(max-height:620px)]:text-base [@media(max-width:1300px)]:text-2xl font-bold text-gray-400 [@media(max-height:650px)]:text-sm">12 <span className="text-[10px] sm:text-sm font-normal">{t("this week")}</span></div>
-                                <div className="text-[10px] sm:text-[12px] font-semibold mt-0.5 sm:mt-1 hidden sm:block text-primary">↑ 2 <span className="text-gray-400 font-normal">{t("newly added")}</span></div>
-                            </div>
-                        </div>
-
-                        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.06)] border border-gray-200 dark:border-gray-700 p-2 sm:p-4 flex flex-row items-center justify-between text-left overflow-hidden [@media(max-height:650px)]:p-1">
-                            <div className="min-w-0">
-                                <div className="text-[11px] sm:text-[13px] font-bold text-gray-900 dark:text-white mb-0.5 sm:mb-1 [@media(max-height:650px)]:text-[10px]">{t("Total Revenue")}</div>
-                                <div className="text-xl sm:text-3xl [@media(max-height:850px)]:text-xl [@media(max-height:620px)]:text-base [@media(max-width:1300px)]:text-2xl font-bold [@media(max-height:650px)]:text-sm text-primary">$35,200</div>
-                                <div className="text-[10px] sm:text-[13px] font-semibold mt-0.5 sm:mt-1 flex items-center justify-start hidden sm:flex text-primary">
-                                    <TrendingUp className="w-3 h-3 sm:w-3.5 sm:h-3.5 ltr:mr-1 rtl:ml-1 text-primary" />
-                                    12.5% <span className="text-gray-400 ltr:ml-1 rtl:mr-1 font-normal">{t("this month")}</span>
-                                </div>
-                            </div>
-                            <div className="h-8 w-16 sm:h-12 sm:w-24 [@media(max-width:1300px)]:w-12 [@media(max-width:1300px)]:h-6 [@media(max-width:900px)]:hidden flex-shrink-0 ltr:ml-2 rtl:mr-2 flex items-center justify-center">
-                                <LineChart className="w-full h-full text-primary" />
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                {/* Feature Icons Row - Less top margin */}
-                <div className="grid grid-cols-2 grid-cols-4 gap-4 mt-4 [@media(max-height:850px)]:mt-2 [@media(max-height:620px)]:mt-1 pt-2">
-                    <div className="text-center">
-                        <div className="w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-3 bg-primary/15">
-                            <Users className="w-5 h-5 text-primary" />
-                        </div>
-                        <div className="text-[12px] font-bold text-gray-900 dark:text-white mb-1">{t("HRM & Payroll")}</div>
-                        <div className="text-[11px] text-gray-500 dark:text-gray-400 leading-relaxed px-1">{t("Manage employees, attendance & payroll seamlessly.")}</div>
-                    </div>
-                    <div className="text-center">
-                        <div className="w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-3 bg-primary/15">
-                            <Calculator className="w-5 h-5 text-primary" />
-                        </div>
-                        <div className="text-[12px] font-bold text-gray-900 dark:text-white mb-1">{t("Account & Finance")}</div>
-                        <div className="text-[11px] text-gray-500 dark:text-gray-400 leading-relaxed px-1">{t("Track double-entry bookkeeping & invoices.")}</div>
-                    </div>
-                    <div className="text-center">
-                        <div className="w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-3 bg-primary/15">
-                            <Package className="w-5 h-5 text-primary" />
-                        </div>
-                        <div className="text-[12px] font-bold text-gray-900 dark:text-white mb-1">{t("POS & Stock")}</div>
-                        <div className="text-[11px] text-gray-500 dark:text-gray-400 leading-relaxed px-1">{t("Organize products, stock & point of sale.")}</div>
-                    </div>
-                    <div className="text-center">
-                        <div className="w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-3 bg-primary/15">
-                            <Briefcase className="w-5 h-5 text-primary" />
-                        </div>
-                        <div className="text-[12px] font-bold text-gray-900 dark:text-white mb-1">{t("Recruitment & Contracts")}</div>
-                        <div className="text-[11px] text-gray-500 dark:text-gray-400 leading-relaxed px-1">{t("Streamline job postings, candidates & contracts.")}</div>
-                    </div>
-                </div>
+        <div className="relative flex flex-1 flex-col justify-between overflow-hidden rounded-2xl bg-[#052638] p-5 sm:p-7 lg:p-8">
+            <img src="/login-erp-team.jpg" alt="Colleagues collaborating while reviewing business analytics on a shared screen" className="absolute inset-0 h-full w-full object-cover object-[center_42%]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-[#041f22]/50 via-transparent to-[#041f22]/95" aria-hidden="true" />
+            <div className="relative z-10 flex items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#062b2a]/55 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-white backdrop-blur-sm sm:text-[11px]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#6EE7B7]" />
+                    ERP management platform
+                </span>
+                <span className="hidden items-center gap-1.5 rounded-full border border-white/20 bg-[#062b2a]/55 px-2.5 py-1.5 text-[10px] font-semibold text-white backdrop-blur-sm sm:inline-flex">
+                    <ShieldCheck className="h-3.5 w-3.5 text-[#6EE7B7]" /> Secure workspace
+                </span>
             </div>
-        </>
+
+            <div className="relative z-10 mt-auto pt-10">
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-white backdrop-blur-sm">
+                    <Building2 className="h-3.5 w-3.5 text-[#6EE7B7]" /> One connected workspace
+                </span>
+                <h2 className="mt-3 max-w-lg text-2xl font-bold leading-[1.12] tracking-tight text-white sm:text-3xl xl:text-[38px]">
+                    {t('Bring your business')}<br />
+                    {t('into')} <span className="text-[#6EE7B7]">{t('clear focus.')}</span>
+                </h2>
+                <p className="mt-2 max-w-md text-xs font-medium leading-5 text-white/90 sm:text-sm sm:leading-6">
+                    {t('Manage teams, finances and operations together with ErpZen.')}
+                </p>
+            </div>
+
+            <div className="relative z-10 mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-white/20 pt-3 text-[10px] font-semibold text-white/90 sm:mt-6 sm:pt-4 sm:text-[11px]">
+                <span>Waasi Technologies Group</span>
+                <span className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-[#6EE7B7]" />Built for growing teams</span>
+            </div>
+        </div>
     );
 }
-
 export default function Login({
     status,
     canResetPassword,
@@ -263,6 +149,7 @@ export default function Login({
             title={t('Welcome back!')}
             description={t('Sign in to continue to your account')}
             sideContent={<LoginSideContent />}
+            variant="login"
         >
             <Head title={t('Log in')} />
 

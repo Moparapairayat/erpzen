@@ -84,7 +84,7 @@ class InstallerController extends Controller
 
             $this->createEnvFile($data);
 
-            return redirect('/install/database');
+            return Inertia::location(route('installer.database'));
         } catch (\Exception $e) {
             return back()->withErrors(['database' => $e->getMessage()])->withInput();
         }
